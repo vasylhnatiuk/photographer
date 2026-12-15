@@ -636,7 +636,7 @@
 
     <p class="hero__sub">Love stories, portraits &amp; others.</p>
 
-    <a href="/#packages" class="hero__cta">
+    <a href="https://instagram.com/vas.photo.nyc" class="hero__cta">
       Packages &amp; bookings
     </a>
 
@@ -805,82 +805,98 @@
   </div>
 </section>
 
-<section id="packages" class="packages-section">
-  <div class="gallery-header reveal" style="max-width:1280px;margin:0 auto 0;">
-    <span class="gallery-header__label">Packages</span>
-    <span class="gallery-header__index">02</span>
-  </div>
-  <div class="packages-grid">
-    <article class="package-card reveal">
-      <img src="{% if price_photos.0 %}{% if price_photos.0.image %}{{ price_photos.0.image.url }}{% elif price_photos.0.file %}{{ price_photos.0.file.url }}{% elif price_photos.0.photo %}{{ price_photos.0.photo.url }}{% else %}{{ price_photos.0.url }}{% endif %}{% else %}{% static 'images/l3.jpg' %}{% endif %}" alt="Standard">
-      <div class="package-card__body">
-        <h3>Standard</h3>
-        <div class="package-card__price"><span class="package-card__was">$500</span><span class="package-card__now">$350</span></div>
-        <ul>
-          <li>1 hour coverage</li>
-          <li>50+ high-edited photos</li>
-          <li>1 location (or 2 if they are close)</li>
-          <li>Help with posing / prompts for candid shots</li>
-          <li>Help with choosing locations and outfits</li>
-          <li>Full gallery in 7 days</li>
-        </ul>
-        <p class="package-card__note">Half-package — 30 min, 1 location, 30 photos — <s>$350</s> $250</p>
-      </div>
-    </article>
-    <article class="package-card is-hit reveal">
-      <span class="package-card__tag">Most booked</span>
-      <img src="{% if price_photos.1 %}{% if price_photos.1.image %}{{ price_photos.1.image.url }}{% elif price_photos.1.file %}{{ price_photos.1.file.url }}{% elif price_photos.1.photo %}{{ price_photos.1.photo.url }}{% else %}{{ price_photos.1.url }}{% endif %}{% else %}{% static 'images/l4.jpg' %}{% endif %}" alt="Advanced">
-      <div class="package-card__body">
-        <h3>Advanced</h3>
-        <div class="package-card__price"><span class="package-card__was">$800</span><span class="package-card__now">$600</span></div>
-        <ul>
-          <li>2 hours coverage</li>
-          <li>100+ high-edited photos</li>
-          <li>2–3 locations</li>
-          <li>Help with posing / prompts for candid shots</li>
-          <li>Help with choosing locations and outfits</li>
-          <li>Full gallery in 7 days</li>
-        </ul>
-        <p class="package-card__note">1.5 h package — 2 locations, 75+ photos — <s>$700</s> $500</p>
-      </div>
-    </article>
-    <article class="package-card reveal">
-      <img src="{% if price_photos.2 %}{% if price_photos.2.image %}{{ price_photos.2.image.url }}{% elif price_photos.2.file %}{{ price_photos.2.file.url }}{% elif price_photos.2.photo %}{{ price_photos.2.photo.url }}{% else %}{{ price_photos.2.url }}{% endif %}{% else %}{% static 'images/p4.jpg' %}{% endif %}" alt="Premium">
-      <div class="package-card__body">
-        <h3>Premium</h3>
-        <div class="package-card__price"><span class="package-card__was">$1,000</span><span class="package-card__now">$800</span></div>
-        <ul>
-          <li>3 hours coverage</li>
-          <li>150+ high-edited photos</li>
-          <li>3–4 locations</li>
-          <li>Help with posing / prompts for candid shots</li>
-          <li>Help with choosing locations and outfits</li>
-          <li>Full gallery in 7 days</li>
-        </ul>
-      </div>
-    </article>
-    <article class="package-card reveal">
-      <img src="{% if price_photos.3 %}{% if price_photos.3.image %}{{ price_photos.3.image.url }}{% elif price_photos.3.file %}{{ price_photos.3.file.url }}{% elif price_photos.3.photo %}{{ price_photos.3.photo.url }}{% else %}{{ price_photos.3.url }}{% endif %}{% else %}{% static 'images/w1.jpg' %}{% endif %}" alt="Weddings and events">
-      <div class="package-card__body">
-        <h3>Weddings &amp; events</h3>
-        <div class="package-card__price"><span class="package-card__now">On request</span></div>
-        <ul>
-          <li>Built around your day, not a fixed menu</li>
-          <li>Price follows the hours and the venue</li>
-          <li>Longer coverage comes with a kinder rate</li>
-          <li>Send the place and the timeline — I’ll write you a number</li>
-        </ul>
-        <p class="package-card__note">No two weddings cost the same. That’s the point.</p>
-      </div>
-    </article>
-  </div>
-</section>
+<!--<section id="packages" class="packages-section">-->
+<!--  <div class="gallery-header reveal" style="max-width:1280px;margin:0 auto 0;">-->
+<!--    <span class="gallery-header__label">Packages</span>-->
+<!--    <span class="gallery-header__index">02</span>-->
+<!--  </div>-->
+<!--  <div class="packages-grid">-->
+<!--    <article class="package-card reveal">-->
+<!--      <img src="{% if price_photos.0 %}{% if price_photos.0.image %}{{ price_photos.0.image.url }}{% elif price_photos.0.file %}{{ price_photos.0.file.url }}{% elif price_photos.0.photo %}{{ price_photos.0.photo.url }}{% else %}{{ price_photos.0.url }}{% endif %}{% else %}{% static 'images/l3.jpg' %}{% endif %}" alt="Standard">-->
+<!--      <div class="package-card__body">-->
+<!--        <h3>Standard</h3>-->
+<!--        <div class="package-card__price"><span class="package-card__was">$500</span><span class="package-card__now">$350</span></div>-->
+<!--        <ul>-->
+<!--          <li>1 hour coverage</li>-->
+<!--          <li>50+ high-edited photos</li>-->
+<!--          <li>1 location (or 2 if they are close)</li>-->
+<!--          <li>Help with posing / prompts for candid shots</li>-->
+<!--          <li>Help with choosing locations and outfits</li>-->
+<!--          <li>Full gallery in 7 days</li>-->
+<!--        </ul>-->
+<!--        <p class="package-card__note">Half-package — 30 min, 1 location, 30 photos — <s>$350</s> $250</p>-->
+<!--      </div>-->
+<!--    </article>-->
+<!--    <article class="package-card is-hit reveal">-->
+<!--      <span class="package-card__tag">Most booked</span>-->
+<!--      <img src="{% if price_photos.1 %}{% if price_photos.1.image %}{{ price_photos.1.image.url }}{% elif price_photos.1.file %}{{ price_photos.1.file.url }}{% elif price_photos.1.photo %}{{ price_photos.1.photo.url }}{% else %}{{ price_photos.1.url }}{% endif %}{% else %}{% static 'images/l4.jpg' %}{% endif %}" alt="Advanced">-->
+<!--      <div class="package-card__body">-->
+<!--        <h3>Advanced</h3>-->
+<!--        <div class="package-card__price"><span class="package-card__was">$800</span><span class="package-card__now">$600</span></div>-->
+<!--        <ul>-->
+<!--          <li>2 hours coverage</li>-->
+<!--          <li>100+ high-edited photos</li>-->
+<!--          <li>2–3 locations</li>-->
+<!--          <li>Help with posing / prompts for candid shots</li>-->
+<!--          <li>Help with choosing locations and outfits</li>-->
+<!--          <li>Full gallery in 7 days</li>-->
+<!--        </ul>-->
+<!--        <p class="package-card__note">1.5 h package — 2 locations, 75+ photos — <s>$700</s> $500</p>-->
+<!--      </div>-->
+<!--    </article>-->
+<!--    <article class="package-card reveal">-->
+<!--      <img src="{% if price_photos.2 %}{% if price_photos.2.image %}{{ price_photos.2.image.url }}{% elif price_photos.2.file %}{{ price_photos.2.file.url }}{% elif price_photos.2.photo %}{{ price_photos.2.photo.url }}{% else %}{{ price_photos.2.url }}{% endif %}{% else %}{% static 'images/p4.jpg' %}{% endif %}" alt="Premium">-->
+<!--      <div class="package-card__body">-->
+<!--        <h3>Premium</h3>-->
+<!--        <div class="package-card__price"><span class="package-card__was">$1,000</span><span class="package-card__now">$800</span></div>-->
+<!--        <ul>-->
+<!--          <li>3 hours coverage</li>-->
+<!--          <li>150+ high-edited photos</li>-->
+<!--          <li>3–4 locations</li>-->
+<!--          <li>Help with posing / prompts for candid shots</li>-->
+<!--          <li>Help with choosing locations and outfits</li>-->
+<!--          <li>Full gallery in 7 days</li>-->
+<!--        </ul>-->
+<!--      </div>-->
+<!--    </article>-->
+<!--    <article class="package-card reveal">-->
+<!--      <img src="{% if price_photos.3 %}{% if price_photos.3.image %}{{ price_photos.3.image.url }}{% elif price_photos.3.file %}{{ price_photos.3.file.url }}{% elif price_photos.3.photo %}{{ price_photos.3.photo.url }}{% else %}{{ price_photos.3.url }}{% endif %}{% else %}{% static 'images/w1.jpg' %}{% endif %}" alt="Weddings and events">-->
+<!--      <div class="package-card__body">-->
+<!--        <h3>Weddings &amp; events</h3>-->
+<!--        <div class="package-card__price"><span class="package-card__now">On request</span></div>-->
+<!--        <ul>-->
+<!--          <li>Built around your day, not a fixed menu</li>-->
+<!--          <li>Price follows the hours and the venue</li>-->
+<!--          <li>Longer coverage comes with a kinder rate</li>-->
+<!--          <li>Send the place and the timeline — I’ll write you a number</li>-->
+<!--        </ul>-->
+<!--        <p class="package-card__note">No two weddings cost the same. That’s the point.</p>-->
+<!--      </div>-->
+<!--    </article>-->
+<!--  </div>-->
+<!--</section>-->
 
-
+<!--<div class="pricing-note reveal">-->
+<!--  <p class="pricing-note__eyebrow">Custom pricing</p>-->
+<!--  <h3>Photography from $350 / hour</h3>-->
+<!--  <p class="pricing-note__copy">-->
+<!--    Every event is different, so the final price depends on the type of event,-->
+<!--    the time needed, and the location. Longer bookings come with a lower hourly rate.-->
+<!--    For a personalized quote, send me a message on Instagram or submit the inquiry form.-->
+<!--  </p>-->
+<!--  <p class="pricing-note__links">-->
+<!--    <a href="https://instagram.com/vas.photo.nyc" target="_blank" rel="noopener">Message me on Instagram</a>-->
+<!--    &nbsp; · &nbsp; <a href="#inquiry">Request a quote</a>-->
+<!--  </p>-->
+<!--</div>-->
 <section id="inquiry" class="inquiry-section">
   <div class="inquiry-wrap">
-    <h2>Let’s capture your story. Reach me through this form, or text me on <a href="https://instagram.com/vas.photo.nyc" target="_blank" rel="noopener">Instagram</a>.</h2>
-    {% if form_sent %}<p class="form-ok">Thank you. I will write you on Instagram.</p>{% endif %}
+    <h2>Let’s capture your story. You can reach me through <a href="https://instagram.com/vas.photo.nyc">Instagram</a> or this form.</h2>
+    <p style="margin: -0.8rem 0 1.8rem; color: #6a635c; font-size: .9rem; line-height: 1.7;">
+      I can email you once I receive your inquiry. For a quicker response, just message me on
+      <a href="https://instagram.com/vas.photo.nyc" target="_blank" rel="noopener">Instagram</a>.
+    </p>
+    {% if form_sent %}<p class="form-ok">Thank you. I’ll get back to you by email.</p>{% endif %}
     <form method="post">
       {% csrf_token %}
       <input type="hidden" name="inquiry" value="1">
@@ -893,8 +909,8 @@
         <option>Wedding / event</option>
         <option>Other</option>
       </select>
-      <label>Phone</label>
-      <input type="tel" name="phone" required>
+      <label>Email</label>
+      <input type="email" name="email" required>
       <label>Shoot date — one day, or a range if you’re flexible</label>
       <div class="inquiry-dates">
         <input type="date" name="date_from">
