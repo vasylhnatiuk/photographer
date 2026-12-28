@@ -56,7 +56,7 @@ def home(request):
         ]))
         Client.objects.create(
             name=name or 'Inquiry',
-            email='inquiry@vas.photo.nyc',
+            email=request.POST.get('email'),
             phone=phone,
             message=details,
         )
