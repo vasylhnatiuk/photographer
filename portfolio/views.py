@@ -54,9 +54,10 @@ def home(request):
             f'Instagram: {instagram}' if instagram else '',
             request.POST.get('preferred_contact'),
         ]))
+        email = request.POST.get('email')
         Client.objects.create(
             name=name or 'Inquiry',
-            email=request.POST.get('email'),
+            email=email,
             phone=phone,
             message=details,
         )
@@ -68,6 +69,7 @@ def home(request):
         Name: {name or "Not provided"}
         Phone: {phone or "Not provided"}
         Instagram: {instagram or "Not provided"}
+        email: {email or "Not provided"}
 
         SHOOT DETAILS
         -------------
